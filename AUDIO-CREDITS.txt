@@ -1,0 +1,9 @@
+Audio credits
+
+"Ferrari 250 GTO, Engine Sound.ogg" by Provo rossi
+Source: https://commons.wikimedia.org/wiki/File:Ferrari_250_GTO,_Engine_Sound.ogg
+License: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+The game embeds the recording and adjusts playback pitch and volume during racing. The recording is of a Ferrari 250 GTO. It is not a Formula 1 engine recording.
+Menu, countdown, collision and tire effects are synthesized in the game.
